@@ -420,6 +420,11 @@
     "icon": "https://raw.githubusercontent.com/Uwe1958/ioBroker.bluesound/main/admin/bluesound.png",
     "type": "multimedia"
   },
+  "bluetooth-player": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.bluetooth-player/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.bluetooth-player/main/admin/bluetooth-player.svg",
+    "type": "multimedia"
+  },
   "bluetti": {
     "meta": "https://raw.githubusercontent.com/Percy2Live/ioBroker.bluetti/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Percy2Live/ioBroker.bluetti/main/admin/bluetti.png",
