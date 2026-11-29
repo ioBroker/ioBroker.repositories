@@ -2160,6 +2160,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.miele/master/admin/xmiele.png",
     "type": "household"
   },
+  "miele-cloud": {
+    "meta": "https://raw.githubusercontent.com/bueste/ioBroker.miele-cloud/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/bueste/ioBroker.miele-cloud/main/admin/miele-cloud.svg",
+    "type": "household"
+  },
   "miele-local": {
     "meta": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.miele-local/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.miele-local/main/admin/miele-local.png",
