@@ -4180,6 +4180,11 @@
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.wattcycle/main/admin/wattcycle.png",
     "type": "energy"
   },
+  "weather-insights": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.weather-insights/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.weather-insights/main/admin/weather-insights.png",
+    "type": "weather"
+  },
   "weather-warnings": {
     "meta": "https://raw.githubusercontent.com/ticaki/ioBroker.weather-warnings/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ticaki/ioBroker.weather-warnings/main/admin/weather-warnings.png",
