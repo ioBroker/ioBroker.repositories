@@ -1035,6 +1035,11 @@
     "icon": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.faikout/main/admin/faikout.png",
     "type": "climate-control"
   },
+  "faikout-ac": {
+    "meta": "https://raw.githubusercontent.com/RaW79/ioBroker.faikout-ac/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/RaW79/ioBroker.faikout-ac/main/admin/faikout.png",
+    "type": "climate-control"
+  },
   "fairland": {
     "meta": "https://raw.githubusercontent.com/dude2k/ioBroker.fairland/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/dude2k/ioBroker.fairland/main/admin/fairland.png",
@@ -2715,6 +2720,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.philips-air/master/admin/philips-air.png",
     "type": "household"
   },
+  "philips-air-cloud": {
+    "meta": "https://raw.githubusercontent.com/reloxx13/ioBroker.philips-air-cloud/master/io-package.json",
+    "icon": "https://raw.githubusercontent.com/reloxx13/ioBroker.philips-air-cloud/master/admin/philips-air.png",
+    "type": "household"
+  },
   "philips-tv": {
     "meta": "https://raw.githubusercontent.com/AlCalzone/ioBroker.philips-tv/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/AlCalzone/ioBroker.philips-tv/master/admin/philips-tv.png",
@@ -3270,6 +3280,11 @@
     "icon": "https://raw.githubusercontent.com/gaudes/ioBroker.slideshow/main/admin/slideshow.png",
     "type": "visualization"
   },
+  "sma-echarger": {
+    "meta": "https://raw.githubusercontent.com/SpongeTroN86/ioBroker.sma-echarger/refs/heads/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/SpongeTroN86/ioBroker.sma-echarger/refs/heads/main/admin/sma-echarger.png",
+    "type": "energy"
+  },
   "sma-em": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.sma-em/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.sma-em/master/admin/sma-em.png",
@@ -3795,6 +3810,11 @@
     "icon": "https://raw.githubusercontent.com/simatec/ioBroker.uv-protect/master/admin/uv-protect.png",
     "type": "weather"
   },
+  "vacuula": {
+    "meta": "https://raw.githubusercontent.com/muffin142/ioBroker.vacuula/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/muffin142/ioBroker.vacuula/main/admin/vacuula.png",
+    "type": "household"
+  },
   "vaillant": {
     "meta": "https://raw.githubusercontent.com/TA2k/ioBroker.vaillant/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/TA2k/ioBroker.vaillant/master/admin/vaillant.png",
@@ -3948,6 +3968,11 @@
   "vis-2-widgets-tibberlink": {
     "meta": "https://raw.githubusercontent.com/ssbingo/ioBroker.vis-2-widgets-tibberlink/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ssbingo/ioBroker.vis-2-widgets-tibberlink/main/admin/vis-2-widgets-tibberlink.png",
+    "type": "visualization-widgets"
+  },
+  "vis-2-widgets-ugso-special": {
+    "meta": "https://raw.githubusercontent.com/rockbaer2007/ioBroker.vis-2-widgets-ugso-special/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/rockbaer2007/ioBroker.vis-2-widgets-ugso-special/main/admin/ugso-special.svg",
     "type": "visualization-widgets"
   },
   "vis-2-widgets-weather-and-heating": {
@@ -4144,6 +4169,11 @@
     "meta": "https://raw.githubusercontent.com/rnc11/ioBroker.waip-web/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/rnc11/ioBroker.waip-web/main/admin/waip-web.png",
     "type": "alarm"
+  },
+  "waipu": {
+    "meta": "https://raw.githubusercontent.com/Thorhammer1967/ioBroker.waipu/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Thorhammer1967/ioBroker.waipu/main/admin/waipu.png",
+    "type": "multimedia"
   },
   "wallpanel": {
     "meta": "https://raw.githubusercontent.com/xXBJXx/ioBroker.wallpanel/main/io-package.json",
