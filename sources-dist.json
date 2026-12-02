@@ -3315,6 +3315,11 @@
     "icon": "https://raw.githubusercontent.com/oweitman/ioBroker.smart-text2command/main/admin/smart-text2command.png",
     "type": "misc-data"
   },
+  "smart-watering": {
+    "meta": "https://raw.githubusercontent.com/Jochen-Lip/ioBroker.smart-watering/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Jochen-Lip/ioBroker.smart-watering/main/admin/smart-watering.png",
+    "type": "garden"
+  },
   "smartcontrol": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.smartcontrol/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.smartcontrol/master/admin/smartcontrol.png",
