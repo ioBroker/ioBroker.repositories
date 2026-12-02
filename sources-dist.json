@@ -2515,6 +2515,11 @@
     "icon": "https://raw.githubusercontent.com/mr-suw/ioBroker.oasecontrol/main/admin/oasecontrol.png",
     "type": "garden"
   },
+  "objectradar": {
+    "meta": "https://raw.githubusercontent.com/smolo-de/ioBroker.objectradar/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/smolo-de/ioBroker.objectradar/main/admin/objectradar.svg",
+    "type": "utility"
+  },
   "ocpp": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.ocpp/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.ocpp/main/admin/ocpp.png",
