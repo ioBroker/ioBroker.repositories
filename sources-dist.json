@@ -405,6 +405,11 @@
     "icon": "https://raw.githubusercontent.com/AlCalzone/ioBroker.ble/master/admin/ble.png",
     "type": "hardware"
   },
+  "ble-gateway": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.ble-gateway/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.ble-gateway/main/admin/ble-gateway.png",
+    "type": "hardware"
+  },
   "blebox": {
     "meta": "https://raw.githubusercontent.com/ka-vaNu/ioBroker.blebox/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ka-vaNu/ioBroker.blebox/master/admin/blebox.png",
