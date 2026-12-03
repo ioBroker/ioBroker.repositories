@@ -81,6 +81,12 @@
     "type": "climate-control",
     "version": "0.0.4"
   },
+  "airplay-receiver": {
+    "meta": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.airplay-receiver/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.airplay-receiver/main/admin/airplay-receiver.png",
+    "type": "multimedia",
+    "version": "0.1.6"
+  },
   "airquality": {
     "meta": "https://raw.githubusercontent.com/raschy/ioBroker.airquality/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/raschy/ioBroker.airquality/main/admin/airquality.png",
