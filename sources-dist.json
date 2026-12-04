@@ -310,6 +310,11 @@
     "icon": "https://raw.githubusercontent.com/sirjojo69/ioBroker.awattar/master/admin/awattar.png",
     "type": "utility"
   },
+  "awekas-connector": {
+    "meta": "https://raw.githubusercontent.com/awekas/ioBroker.awekas-connector/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/awekas/ioBroker.awekas-connector/main/admin/awekas-weather-connector.png",
+    "type": "weather"
+  },
   "awtrix-light": {
     "meta": "https://raw.githubusercontent.com/klein0r/ioBroker.awtrix-light/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/klein0r/ioBroker.awtrix-light/master/admin/awtrix-light.png",
@@ -354,6 +359,11 @@
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.beckhoff/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.beckhoff/master/admin/beckhoff.png",
     "type": "hardware"
+  },
+  "bee": {
+    "meta": "https://raw.githubusercontent.com/ioSofting/ioBroker.bee/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioSofting/ioBroker.bee/main/admin/bee.svg",
+    "type": "general"
   },
   "benchmark": {
     "meta": "https://raw.githubusercontent.com/foxriver76/ioBroker.benchmark/main/io-package.json",
@@ -589,6 +599,11 @@
     "meta": "https://raw.githubusercontent.com/Bannsaenger/ioBroker.codesys-nvl/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Bannsaenger/ioBroker.codesys-nvl/main/admin/codesys-nvl.png",
     "type": "hardware"
+  },
+  "coffeelink": {
+    "meta": "https://raw.githubusercontent.com/chrvidal/ioBroker.coffeelink/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/chrvidal/ioBroker.coffeelink/main/admin/coffeelink.png",
+    "type": "household"
   },
   "cometvisu": {
     "meta": "https://raw.githubusercontent.com/joltcoke/ioBroker.cometvisu/main/io-package.json",
@@ -1030,6 +1045,11 @@
     "icon": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.faikout/main/admin/faikout.png",
     "type": "climate-control"
   },
+  "faikout-ac": {
+    "meta": "https://raw.githubusercontent.com/RaW79/ioBroker.faikout-ac/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/RaW79/ioBroker.faikout-ac/main/admin/faikout.png",
+    "type": "climate-control"
+  },
   "fairland": {
     "meta": "https://raw.githubusercontent.com/dude2k/ioBroker.fairland/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/dude2k/ioBroker.fairland/main/admin/fairland.png",
@@ -1224,11 +1244,6 @@
     "meta": "https://raw.githubusercontent.com/hombach/ioBroker.go-e-charger/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/hombach/ioBroker.go-e-charger/master/admin/go-eCharger.png",
     "type": "vehicle"
-  },
-  "go-e-wallbox": {
-    "meta": "https://raw.githubusercontent.com/BenZ-ITS/ioBroker.go-e-wallbox/main/io-package.json",
-    "icon": "https://raw.githubusercontent.com/BenZ-ITS/ioBroker.go-e-wallbox/main/admin/go-e-wallbox.png",
-    "type": "energy"
   },
   "goodwe": {
     "meta": "https://raw.githubusercontent.com/typhosj/ioBroker.goodwe/main/io-package.json",
@@ -1464,6 +1479,11 @@
     "meta": "https://raw.githubusercontent.com/ipod86/ioBroker.home-guard/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ipod86/ioBroker.home-guard/main/admin/home-guard.png",
     "type": "alarm"
+  },
+  "home3d": {
+    "meta": "https://raw.githubusercontent.com/psychoschurik/ioBroker.home3d/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/psychoschurik/ioBroker.home3d/main/admin/home3d.svg",
+    "type": "visualization"
   },
   "homeconnect": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.homeconnect/master/io-package.json",
@@ -2215,11 +2235,6 @@
     "icon": "https://raw.githubusercontent.com/Steiger04/ioBroker.milight-smart-light/master/admin/milight-smart-light.png",
     "type": "lighting"
   },
-  "mill-local": {
-    "meta": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.mill-local/main/io-package.json",
-    "icon": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.mill-local/main/admin/mill-local.png",
-    "type": "climate-control"
-  },
   "millheater": {
     "meta": "https://raw.githubusercontent.com/webbummler/ioBroker.millheater/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/webbummler/ioBroker.millheater/main/admin/millheater.png",
@@ -2715,6 +2730,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.philips-air/master/admin/philips-air.png",
     "type": "household"
   },
+  "philips-air-cloud": {
+    "meta": "https://raw.githubusercontent.com/reloxx13/ioBroker.philips-air-cloud/master/io-package.json",
+    "icon": "https://raw.githubusercontent.com/reloxx13/ioBroker.philips-air-cloud/master/admin/philips-air.png",
+    "type": "household"
+  },
   "philips-tv": {
     "meta": "https://raw.githubusercontent.com/AlCalzone/ioBroker.philips-tv/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/AlCalzone/ioBroker.philips-tv/master/admin/philips-tv.png",
@@ -3035,6 +3055,11 @@
     "icon": "https://raw.githubusercontent.com/phifogg/ioBroker.sainlogic/master/admin/sainlogic.png",
     "type": "weather"
   },
+  "salus": {
+    "meta": "https://raw.githubusercontent.com/2K-Darkness/ioBroker.salus/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/2K-Darkness/ioBroker.salus/main/admin/salus.png",
+    "type": "climate-control"
+  },
   "samsung": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.samsung/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.samsung/master/admin/samsung.png",
@@ -3264,6 +3289,11 @@
     "meta": "https://raw.githubusercontent.com/gaudes/ioBroker.slideshow/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/gaudes/ioBroker.slideshow/main/admin/slideshow.png",
     "type": "visualization"
+  },
+  "sma-echarger": {
+    "meta": "https://raw.githubusercontent.com/SpongeTroN86/ioBroker.sma-echarger/refs/heads/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/SpongeTroN86/ioBroker.sma-echarger/refs/heads/main/admin/sma-echarger.png",
+    "type": "energy"
   },
   "sma-em": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.sma-em/master/io-package.json",
@@ -3675,6 +3705,11 @@
     "icon": "https://raw.githubusercontent.com/bowao/ioBroker.tinyrx4/master/admin/tinyRX4.png",
     "type": "hardware"
   },
+  "toshiba-ac": {
+    "meta": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.toshiba-ac/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.toshiba-ac/main/admin/toshiba-ac.png",
+    "type": "climate-control"
+  },
   "toyota": {
     "meta": "https://raw.githubusercontent.com/TA2k/ioBroker.toyota/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/TA2k/ioBroker.toyota/master/admin/toyota.png",
@@ -3789,6 +3824,11 @@
     "meta": "https://raw.githubusercontent.com/simatec/ioBroker.uv-protect/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/simatec/ioBroker.uv-protect/master/admin/uv-protect.png",
     "type": "weather"
+  },
+  "vacuula": {
+    "meta": "https://raw.githubusercontent.com/muffin142/ioBroker.vacuula/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/muffin142/ioBroker.vacuula/main/admin/vacuula.png",
+    "type": "household"
   },
   "vaillant": {
     "meta": "https://raw.githubusercontent.com/TA2k/ioBroker.vaillant/master/io-package.json",
@@ -3945,6 +3985,11 @@
     "icon": "https://raw.githubusercontent.com/ssbingo/ioBroker.vis-2-widgets-tibberlink/main/admin/vis-2-widgets-tibberlink.png",
     "type": "visualization-widgets"
   },
+  "vis-2-widgets-ugso-special": {
+    "meta": "https://raw.githubusercontent.com/rockbaer2007/ioBroker.vis-2-widgets-ugso-special/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/rockbaer2007/ioBroker.vis-2-widgets-ugso-special/main/admin/ugso-special.svg",
+    "type": "visualization-widgets"
+  },
   "vis-2-widgets-weather-and-heating": {
     "meta": "https://raw.githubusercontent.com/rg-engineering/ioBroker.vis-2-widgets-weather-and-heating/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/rg-engineering/ioBroker.vis-2-widgets-weather-and-heating/master/admin/vis-2-widgets-weather-and-heating.png",
@@ -4080,6 +4125,11 @@
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-rgraph/master/admin/rgraph.png",
     "type": "visualization-widgets"
   },
+  "vis-screensaver": {
+    "meta": "https://raw.githubusercontent.com/SteinchenIO/ioBroker.vis-screensaver/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/SteinchenIO/ioBroker.vis-screensaver/main/admin/screensaver.svg",
+    "type": "visualization-widgets"
+  },
   "vis-timeandweather": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-timeandweather/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-timeandweather/master/admin/timeandweather.png",
@@ -4139,6 +4189,11 @@
     "meta": "https://raw.githubusercontent.com/rnc11/ioBroker.waip-web/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/rnc11/ioBroker.waip-web/main/admin/waip-web.png",
     "type": "alarm"
+  },
+  "waipu": {
+    "meta": "https://raw.githubusercontent.com/Thorhammer1967/ioBroker.waipu/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Thorhammer1967/ioBroker.waipu/main/admin/waipu.png",
+    "type": "multimedia"
   },
   "wallpanel": {
     "meta": "https://raw.githubusercontent.com/xXBJXx/ioBroker.wallpanel/main/io-package.json",
@@ -4205,6 +4260,11 @@
     "icon": "https://raw.githubusercontent.com/Vertumnus/ioBroker.weblogin/master/admin/logo-login.png",
     "type": "utility"
   },
+  "webradio": {
+    "meta": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.webradio/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.webradio/main/admin/webradio.png",
+    "type": "multimedia"
+  },
   "webui": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.webui/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.webui/master/admin/logo.png",
@@ -4254,6 +4314,11 @@
     "meta": "https://raw.githubusercontent.com/KaiIOB/ioBroker.wiim/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/KaiIOB/ioBroker.wiim/main/admin/wiim.png",
     "type": "multimedia"
+  },
+  "winctrl": {
+    "meta": "https://raw.githubusercontent.com/ZockerFloh7/ioBroker.winctrl/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ZockerFloh7/ioBroker.winctrl/main/admin/winctrl.png",
+    "type": "utility"
   },
   "wiobrowser": {
     "meta": "https://raw.githubusercontent.com/Bettman66/ioBroker.wiobrowser/master/io-package.json",
