@@ -1190,6 +1190,11 @@
     "icon": "https://raw.githubusercontent.com/tim2zg/ioBroker.fronius-wattpilot/main/admin/fronius-wattpilot.png",
     "type": "vehicle"
   },
+  "fronius-fake-sm": {
+    "meta": "https://raw.githubusercontent.com/passuff/ioBroker.fronius-fake-sm/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/passuff/ioBroker.fronius-fake-sm/main/admin/fronius-fake-sm.png",
+    "type": "energy"
+  },
   "frontier_silicon": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.frontier_silicon/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.frontier_silicon/master/admin/radio.png",
