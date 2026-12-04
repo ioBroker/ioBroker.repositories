@@ -1475,6 +1475,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.hmip/master/admin/homematic.png",
     "type": "hardware"
   },
+  "home-guard": {
+    "meta": "https://raw.githubusercontent.com/ipod86/ioBroker.home-guard/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ipod86/ioBroker.home-guard/main/admin/home-guard.png",
+    "type": "alarm"
+  },
   "home3d": {
     "meta": "https://raw.githubusercontent.com/psychoschurik/ioBroker.home3d/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/psychoschurik/ioBroker.home3d/main/admin/home3d.svg",
