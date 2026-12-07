@@ -240,6 +240,11 @@
     "icon": "https://raw.githubusercontent.com/zhihaining/ioBroker.apsystems-ez1/master/admin/apsystems-ez1.png",
     "type": "energy"
   },
+  "aquaclean-bridge": {
+    "meta": "https://raw.githubusercontent.com/barloew/ioBroker.aquaclean-bridge/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/barloew/ioBroker.aquaclean-bridge/main/admin/aquaclean-bridge.png",
+    "type": "household"
+  },
   "artnet": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.artnet/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.artnet/master/admin/artnet.png",
@@ -1245,11 +1250,6 @@
     "icon": "https://raw.githubusercontent.com/hombach/ioBroker.go-e-charger/master/admin/go-eCharger.png",
     "type": "vehicle"
   },
-  "go-e-wallbox": {
-    "meta": "https://raw.githubusercontent.com/BenZ-ITS/ioBroker.go-e-wallbox/main/io-package.json",
-    "icon": "https://raw.githubusercontent.com/BenZ-ITS/ioBroker.go-e-wallbox/main/admin/go-e-wallbox.png",
-    "type": "energy"
-  },
   "goodwe": {
     "meta": "https://raw.githubusercontent.com/typhosj/ioBroker.goodwe/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/typhosj/ioBroker.goodwe/main/admin/goodwe.png",
@@ -1479,6 +1479,16 @@
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.hmip/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.hmip/master/admin/homematic.png",
     "type": "hardware"
+  },
+  "home-guard": {
+    "meta": "https://raw.githubusercontent.com/ipod86/ioBroker.home-guard/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ipod86/ioBroker.home-guard/main/admin/home-guard.png",
+    "type": "alarm"
+  },
+  "home3d": {
+    "meta": "https://raw.githubusercontent.com/psychoschurik/ioBroker.home3d/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/psychoschurik/ioBroker.home3d/main/admin/home3d.svg",
+    "type": "visualization"
   },
   "homeconnect": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.homeconnect/master/io-package.json",
@@ -2229,11 +2239,6 @@
     "meta": "https://raw.githubusercontent.com/Steiger04/ioBroker.milight-smart-light/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/Steiger04/ioBroker.milight-smart-light/master/admin/milight-smart-light.png",
     "type": "lighting"
-  },
-  "mill-local": {
-    "meta": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.mill-local/main/io-package.json",
-    "icon": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.mill-local/main/admin/mill-local.png",
-    "type": "climate-control"
   },
   "millheater": {
     "meta": "https://raw.githubusercontent.com/webbummler/ioBroker.millheater/main/io-package.json",
@@ -3154,6 +3159,11 @@
     "meta": "https://raw.githubusercontent.com/ipod86/ioBroker.script-restore/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ipod86/ioBroker.script-restore/main/admin/script-restore.svg",
     "type": "utility"
+  },
+  "sdui": {
+    "meta": "https://raw.githubusercontent.com/helfi9999/ioBroker.sdui/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/helfi9999/ioBroker.sdui/main/admin/sdui.png",
+    "type": "date-and-time"
   },
   "sehybrid": {
     "meta": "https://raw.githubusercontent.com/heresiarch/ioBroker.sehybrid/main/io-package.json",
