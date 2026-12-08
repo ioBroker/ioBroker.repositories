@@ -1010,6 +1010,11 @@
     "icon": "https://raw.githubusercontent.com/ticaki/ioBroker.espresense/main/admin/espresense.png",
     "type": "geoposition"
   },
+  "eufy-next": {
+    "meta": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.eufy-next/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.eufy-next/main/admin/eufy-next.svg",
+    "type": "iot-systems"
+  },
   "eusec": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.eusec/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.eusec/master/admin/eusec.png",
