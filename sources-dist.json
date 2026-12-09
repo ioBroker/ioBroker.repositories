@@ -1030,6 +1030,11 @@
     "icon": "https://raw.githubusercontent.com/Newan/ioBroker.evcc/main/admin/evcc.png",
     "type": "energy"
   },
+  "evcc-battery-control": {
+    "meta": "https://raw.githubusercontent.com/Schimi1983/ioBroker.evcc-battery-control/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Schimi1983/ioBroker.evcc-battery-control/main/admin/evcc-battery-control.png",
+    "type": "energy"
+  },
   "eventlist": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.eventlist/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.eventlist/master/admin/eventlist.png",
