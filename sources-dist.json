@@ -235,6 +235,11 @@
     "icon": "https://raw.githubusercontent.com/Musashi1965/ioBroker.apple/main/admin/apple.png",
     "type": "multimedia"
   },
+  "appliance-monitor": {
+    "meta": "https://raw.githubusercontent.com/Kespri/ioBroker.appliance-monitor/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Kespri/ioBroker.appliance-monitor/main/admin/appliance-monitor.svg",
+    "type": "household"
+  },
   "apsystems-ez1": {
     "meta": "https://raw.githubusercontent.com/zhihaining/ioBroker.apsystems-ez1/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/zhihaining/ioBroker.apsystems-ez1/master/admin/apsystems-ez1.png",
