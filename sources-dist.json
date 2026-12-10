@@ -3930,6 +3930,11 @@
     "icon": "https://raw.githubusercontent.com/Sefina-DS/ioBroker.victron-gx/main/admin/victron-gx.png",
     "type": "energy"
   },
+  "victronadapter": {
+    "meta": "https://raw.githubusercontent.com/FreeProgrammer1/ioBroker.victronadapter/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/FreeProgrammer1/ioBroker.victronadapter/main/admin/victronadapter.svg",
+    "type": "energy"
+  },
   "viessmann": {
     "meta": "https://raw.githubusercontent.com/misanorot/ioBroker.viessmann/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/misanorot/ioBroker.viessmann/master/admin/viessmann.png",
