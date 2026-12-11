@@ -750,6 +750,11 @@
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.digitalstrom/master/admin/digitalstrom.png",
     "type": "iot-systems"
   },
+  "dirigera": {
+    "meta": "https://raw.githubusercontent.com/typhosj/ioBroker.dirigera/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/typhosj/ioBroker.dirigera/main/admin/dirigera.png",
+    "type": "iot-systems"
+  },
   "discord": {
     "meta": "https://raw.githubusercontent.com/crycode-de/ioBroker.discord/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/crycode-de/ioBroker.discord/main/admin/discord.png",
