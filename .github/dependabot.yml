@@ -9,7 +9,8 @@ updates:
       timezone: Europe/Berlin
 
   - package-ecosystem: npm
-    directory: "/"
+    directories: 
+      - "**/*"
     schedule:
       interval: monthly
       time: "04:00"
