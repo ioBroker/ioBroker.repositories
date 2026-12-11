@@ -750,6 +750,11 @@
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.digitalstrom/master/admin/digitalstrom.png",
     "type": "iot-systems"
   },
+  "dirigera": {
+    "meta": "https://raw.githubusercontent.com/typhosj/ioBroker.dirigera/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/typhosj/ioBroker.dirigera/main/admin/dirigera.png",
+    "type": "iot-systems"
+  },
   "discord": {
     "meta": "https://raw.githubusercontent.com/crycode-de/ioBroker.discord/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/crycode-de/ioBroker.discord/main/admin/discord.png",
@@ -2325,6 +2330,11 @@
     "icon": "https://raw.githubusercontent.com/inventwo/ioBroker.motioneye/main/admin/motioneye.png",
     "type": "hardware"
   },
+  "movieswipe": {
+    "meta": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.movieswipe/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.movieswipe/main/admin/movieswipe.png",
+    "type": "multimedia"
+  },
   "mpd": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.mpd/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.mpd/master/admin/mpd.png",
@@ -2634,6 +2644,11 @@
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.opendtu/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.opendtu/main/admin/opendtu.png",
     "type": "energy"
+  },
+  "openepaperlink": {
+    "meta": "https://raw.githubusercontent.com/bimmi-iobroker/ioBroker.openepaperlink/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/bimmi-iobroker/ioBroker.openepaperlink/main/admin/openepaperlink.png",
+    "type": "hardware"
   },
   "openhab": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.openhab/master/io-package.json",
@@ -3965,6 +3980,11 @@
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-2/master/packages/iobroker.vis-2/admin/vis-2.svg",
     "type": "visualization"
   },
+  "vis-2-widget-snapmaker-u1": {
+    "meta": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-2-widget-snapmaker-u1/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-2-widget-snapmaker-u1/main/admin/icon.svg",
+    "type": "visualization-widgets"
+  },
   "vis-2-widgets-automatic-feeder": {
     "meta": "https://raw.githubusercontent.com/ssbingo/ioBroker.vis-2-widgets-automatic-feeder/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ssbingo/ioBroker.vis-2-widgets-automatic-feeder/main/admin/vis-2-widgets-automatic-feeder.svg",
@@ -4173,6 +4193,11 @@
   "vis-screensaver": {
     "meta": "https://raw.githubusercontent.com/SteinchenIO/ioBroker.vis-screensaver/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/SteinchenIO/ioBroker.vis-screensaver/main/admin/screensaver.svg",
+    "type": "visualization-widgets"
+  },
+  "vis-snapmaker-u1": {
+    "meta": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-snapmaker-u1/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-snapmaker-u1/main/admin/icon.svg",
     "type": "visualization-widgets"
   },
   "vis-timeandweather": {
