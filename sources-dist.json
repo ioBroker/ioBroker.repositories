@@ -2670,6 +2670,11 @@
     "icon": "https://raw.githubusercontent.com/DrozmotiX/ioBroker.opentherm/main/admin/opentherm.png",
     "type": "hardware"
   },
+  "openwa": {
+    "meta": "https://raw.githubusercontent.com/ThorstenBoettler/ioBroker.openwa/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ThorstenBoettler/ioBroker.openwa/main/admin/openwa.png",
+    "type": "messaging"
+  },
   "openwb2": {
     "meta": "https://raw.githubusercontent.com/seaspotter/ioBroker.openwb2/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/seaspotter/ioBroker.openwb2/main/admin/openwb2.png",
