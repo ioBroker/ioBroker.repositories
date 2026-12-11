@@ -3,8 +3,10 @@ import axios from 'axios';
 import {
     addComment,
     addLabel,
+    createLabel,
     deleteLabel,
     getGithub,
+    getLabels,
     getUrl,
     getAllComments,
     deleteComment,
@@ -20,6 +22,8 @@ const require = createRequire(import.meta.url);
 const checker: typeof Repochecker = require('@iobroker/repochecker');
 
 const TEXT_RECHECK = 'RE-CHECK!';
+const TEXT_REREVIEW = 'READY FOR RE-REVIEW';
+const LABEL_REREVIEW = 'RE-REVIEW pending (by mcm1957)';
 const TEXT_COMMENT_TITLE = '## Automated adapter checker';
 const TEXT_MULTIPLE_ADAPTERS =
     '>[!CAUTION]\n>Please create seperate PRs for every adpater to add or update. This PR might be closed as it changes or adds more than one adapter.';
@@ -489,8 +493,17 @@ async function detectChangedAdaptersInFile(filename: string, baseRef: string, he
             if (!meta) {
                 return null;
             }
+            // meta is always a raw.githubusercontent.com URL:
+            //   https://raw.githubusercontent.com/{owner}/{repo}/{branch}/...io-package.json
+            // Extract owner and repo from path segments [1] and [2] and reconstruct the
+            // raw.githubusercontent.com base URL.  This handles monorepo layouts where
+            // io-package.json lives deeper than /{branch}/io-package.json (e.g. vis-2).
+            const rawMatch = meta.match(/^(https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+)\//);
+            const repoUrl = rawMatch
+                ? rawMatch[1]
+                : meta.replace(/\/master\/io-package\.json$/, '').replace(/\/main\/io-package\.json$/, '');
             return {
-                url: meta.replace(/\/master\/io-package\.json$/, '').replace(/\/main\/io-package\.json$/, ''),
+                url: repoUrl,
                 // The version pinned by the entry. Only sources-dist-stable.json entries
                 // carry one - for sources-dist.json entries that stay undefined.
                 version: headJson[name].version,
@@ -722,6 +735,34 @@ function triggerLabelWorkflow(workflow: string, prID: string | number) {
         .catch(e => console.error(e));
 }
 
+/** Returns -1, 0, or 1 like a comparator. Handles x.y.z semver-style strings. */
+function compareVersions(a: string, b: string): number {
+    const pa = a.split('.').map(n => parseInt(n, 10) || 0);
+    const pb = b.split('.').map(n => parseInt(n, 10) || 0);
+    const len = Math.max(pa.length, pb.length);
+    for (let idx = 0; idx < len; idx++) {
+        const diff = (pa[idx] || 0) - (pb[idx] || 0);
+        if (diff !== 0) return diff < 0 ? -1 : 1;
+    }
+    return 0;
+}
+
+async function handleRereviewTrigger(issueNumber: string | number): Promise<void> {
+    // Ensure the label exists in the repo, then add it to the PR
+    const existingLabels: any[] = await getLabels('');
+    if (!existingLabels.find((l: any) => l.name === LABEL_REREVIEW)) {
+        await createLabel(LABEL_REREVIEW, 'RE-REVIEW requested', 'e4e669');
+    }
+    await addLabel(issueNumber, [LABEL_REREVIEW]);
+
+    // Post a reminder comment dated 7 days from now
+    const reminderDate = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
+    const dd = String(reminderDate.getDate()).padStart(2, '0');
+    const mm = String(reminderDate.getMonth() + 1).padStart(2, '0');
+    const yyyy = reminderDate.getFullYear();
+    await addComment(issueNumber, `reminder ${dd}.${mm}.${yyyy}`);
+}
+
 async function doIt() {
     const prID = getPullRequestNumber();
     console.log(`Process PR ${prID}`);
@@ -730,8 +771,19 @@ async function doIt() {
         const event = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
         console.log(`EVENT ${JSON.stringify(event, null, 2)}`);
         if (event.action === 'created' && event.comment) {
-            if (!event.comment.body || event.comment.body.trim() !== TEXT_RECHECK) {
+            const body: string = event.comment.body || '';
+            const author: string = (event.comment.user && event.comment.user.login) || '';
+            const isRecheck = body.includes(TEXT_RECHECK);
+            // READY FOR RE-REVIEW is ignored when posted by mcm1957 (who uses it in instructional comments)
+            const isRereview = author !== 'mcm1957' && body.includes(TEXT_REREVIEW);
+            if (!isRecheck && !isRereview) {
                 return Promise.resolve('No check required');
+            }
+            if (isRereview) {
+                const issueNumber = event.issue ? event.issue.number : '';
+                if (issueNumber) {
+                    await handleRereviewTrigger(issueNumber);
+                }
             }
         }
     }
@@ -978,6 +1030,34 @@ async function doIt() {
             const submittedRelease = links[i].version || latestRelease;
             // Version used for the PR title adjustment (submitted stable version).
             titleVersion = submittedRelease;
+
+            // --- Check: submitted release must exist on npm ---
+            let submittedExistsOnNpm = false;
+            try {
+                const npmInfo = await getUrl(`https://registry.npmjs.org/iobroker.${adapterName.toLowerCase()}`);
+                submittedExistsOnNpm = !!(npmInfo?.versions?.[submittedRelease]);
+            } catch (e) {
+                console.error(`Cannot read npm info for ${adapterName}@${submittedRelease}: ${e}`);
+            }
+            if (!submittedExistsOnNpm) {
+                comments.push({ text: ``, noDecorate: true });
+                comments.push({
+                    text:
+                        `> [!CAUTION]\n` +
+                        `> ## :no_entry: ERROR: Release ${submittedRelease} does NOT exist on npm!\n` +
+                        `> This PR tries to pin a version that is not published on npm. The release must be published on npm before it can be added to the stable repository.\n` +
+                        `> **This PR must not be merged until the release is available on npm.**`,
+                    noDecorate: true,
+                });
+                comments.push({ text: ``, noDecorate: true });
+                try {
+                    await addLabel(prID, ['⛔ STOP ⛔']);
+                } catch (e) {
+                    console.error(`Cannot add label '⛔ STOP ⛔': ${e}`);
+                }
+            }
+            // --- End npm existence check ---
+
             const latestTime = new Date(latest[adapterName].versionDate);
             const latestTimeStr = `${latestTime.getDate()}.${latestTime.getMonth() + 1}.${latestTime.getFullYear()}`;
             const latestDaysOld = Math.floor((now.getTime() - latestTime.getTime()) / ONE_DAY);
@@ -1046,6 +1126,24 @@ async function doIt() {
                 comments.push({ text: `${stableUser} users (stable) (${stableUserPercent}%)`, noDecorate: true });
 
                 if (submittedRelease !== stableRelease) {
+                    // --- Check: downgrade detection ---
+                    if (compareVersions(submittedRelease, stableRelease) < 0) {
+                        comments.push({ text: ``, noDecorate: true });
+                        comments.push({
+                            text:
+                                `:warning: **WARNING: This PR submits a downgrade!** ` +
+                                `The submitted release **${submittedRelease}** is lower than the current stable release **${stableRelease}**. ` +
+                                `Please verify that this downgrade is intentional.`,
+                            noDecorate: true,
+                        });
+                        comments.push({ text: ``, noDecorate: true });
+                        try {
+                            await addLabel(prID, ['⚠️check']);
+                        } catch (e) {
+                            console.error(`Cannot add label '⚠️check': ${e}`);
+                        }
+                    }
+                    // --- End downgrade check ---
                     updateStableUrl = link;
                     updateStableFrom = stableRelease;
                     updateStableTo = submittedRelease;
@@ -1276,18 +1374,6 @@ async function doIt() {
     if (verificationLines.length) {
         comment += `\n\n---\n`;
         comment += verificationLines.map(line => `\n${line}`).join('');
-    }
-
-    if (newAtLatest && newAtLatestUrl) {
-        comment += `\n\n---\n<sub>Prompt for documentation update:<br><br>Create a new PR to add an update to history.md like described at<br>https://github.com/iobroker-bot-orga/myClaude/blob/main/CLAUDE-instructions/CLAUDE-newsNewAtLatest.md<br>Adapter: ${newAtLatestUrl}</sub>`;
-    }
-
-    if (newAtStable && newAtStableUrl) {
-        comment += `\n\n---\n<sub>Prompt for documentation update:<br><br>Create a new PR to add an update to history.md like described at<br>https://github.com/iobroker-bot-orga/myClaude/blob/main/CLAUDE-instructions/CLAUDE-newsNewAtStable.md<br>Adapter: ${newAtStableUrl}</sub>`;
-    }
-
-    if (updateStableUrl && updateStableFrom && updateStableTo) {
-        comment += `\n\n---\n<sub>Prompt for documentation update:<br><br>Create a new PR to add an update to history.md like described at<br>https://github.com/iobroker-bot-orga/myClaude/blob/main/CLAUDE-instructions/CLAUDE-newsUpdateStableRelease.md<br>Adapter: ${updateStableUrl}<br>version range: ${updateStableFrom} to ${updateStableTo}</sub>`;
     }
 
     comment += `\n\n---\n\n**Add comment "${TEXT_RECHECK}" to start check anew**`;
