@@ -3940,6 +3940,11 @@
     "icon": "https://raw.githubusercontent.com/seaspotter/ioBroker.victoriametrics/main/admin/victoriametrics.png",
     "type": "storage"
   },
+  "victron-ble": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.victron-ble/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.victron-ble/main/admin/victron-ble.png",
+    "type": "energy"
+  },
   "victron-cerbo": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.victron-cerbo/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.victron-cerbo/main/admin/victron-cerbo.svg",
