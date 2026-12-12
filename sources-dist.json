@@ -545,6 +545,11 @@
     "icon": "https://raw.githubusercontent.com/maxblome/ioBroker.calendar/master/admin/calendar.png",
     "type": "date-and-time"
   },
+  "calendar-rules": {
+    "meta": "https://raw.githubusercontent.com/BerndAllgaeu/ioBroker.calendar-rules/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/BerndAllgaeu/ioBroker.calendar-rules/main/admin/calendar-rules.png",
+    "type": "date-and-time"
+  },
   "cam-recorder": {
     "meta": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.cam-recorder/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.cam-recorder/main/admin/cam-recorder.png",
