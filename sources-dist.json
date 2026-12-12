@@ -2780,6 +2780,11 @@
     "icon": "https://raw.githubusercontent.com/simatec/ioBroker.pegelalarm/master/admin/pegelalarm.png",
     "type": "weather"
   },
+  "pfsense": {
+    "meta": "https://raw.githubusercontent.com/AlanSRU/ioBroker.pfsense/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/AlanSRU/ioBroker.pfsense/main/admin/pfsense.png",
+    "type": "network"
+  },
   "ph803w": {
     "meta": "https://raw.githubusercontent.com/Apollon77/ioBroker.ph803w/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Apollon77/ioBroker.ph803w/main/admin/ph803w_icon.png",
