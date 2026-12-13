@@ -1228,6 +1228,16 @@ async function doIt() {
                 newAtLatest = true;
                 newAtLatestUrl = link;
                 await addLabel(prID, ['new at LATEST']);
+                // Labels added with GITHUB_TOKEN don't fire workflow events, so set
+                // the check-state and precheck labels directly here rather than relying
+                // on updateLabels.yml (which only catches up via its 3-hourly schedule).
+                for (const label of ['ai-check missing', 'rd-check missing', 'ai-precheck ?', '⌛wip⌛']) {
+                    try {
+                        await addLabel(prID, [label]);
+                    } catch (e) {
+                        console.error(`Cannot add label '${label}': ${e}`);
+                    }
+                }
 
                 const gitComments = await getAllComments(prID);
                 const exists = gitComments.find((comment: any) =>
@@ -1394,6 +1404,13 @@ async function doIt() {
         await addComment(prID, comment);
     } catch (e) {
         console.error(`Cannot add or remove comment: ${e}`);
+    }
+
+    // Dispatch the ai-precheck info workflow AFTER the main check comment so its
+    // comment always appears last. The label was added with GITHUB_TOKEN above and
+    // therefore does not fire the 'labeled' workflow run on its own.
+    if (newAtLatest) {
+        await triggerLabelWorkflow('aiPrecheckPrInfo.yml', prID);
     }
 
     return 'done';
