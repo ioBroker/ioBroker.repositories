@@ -44,7 +44,14 @@ export function deleteLabel(prID: IssueId, label: string): Promise<any> {
         .delete(`https://api.github.com/repos/ioBroker/ioBroker.repositories/${url}`, {
             headers: authHeaders(),
         })
-        .then(response => response.data);
+        .then(response => response.data)
+        .catch((err: any): null => {
+            // 404 means the label is already gone — treat as success
+            if (err?.response?.status === 404) {
+                return null;
+            }
+            throw err;
+        });
 }
 
 export async function getLabels(prID: IssueId): Promise<any[]> {

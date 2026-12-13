@@ -772,8 +772,10 @@ async function doIt() {
         console.log(`EVENT ${JSON.stringify(event, null, 2)}`);
         if (event.action === 'created' && event.comment) {
             const body: string = event.comment.body || '';
+            const author: string = (event.comment.user && event.comment.user.login) || '';
             const isRecheck = body.includes(TEXT_RECHECK);
-            const isRereview = body.includes(TEXT_REREVIEW);
+            // READY FOR RE-REVIEW is ignored when posted by mcm1957 (who uses it in instructional comments)
+            const isRereview = author !== 'mcm1957' && body.includes(TEXT_REREVIEW);
             if (!isRecheck && !isRereview) {
                 return Promise.resolve('No check required');
             }
