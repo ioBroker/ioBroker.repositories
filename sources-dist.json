@@ -3820,6 +3820,11 @@
     "icon": "https://raw.githubusercontent.com/tronity/ioBroker.tronity/main/admin/tronity.png",
     "type": "vehicle"
   },
+  "ts-presence": {
+    "meta": "https://raw.githubusercontent.com/Flyor/ioBroker.ts-presence/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Flyor/ioBroker.ts-presence/main/admin/ts-presence.png",
+    "type": "messaging"
+  },
   "tunnelbroker-endpoint-updater": {
     "meta": "https://raw.githubusercontent.com/wattnpapa/ioBroker.tunnelbroker-endpoint-updater/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/wattnpapa/ioBroker.tunnelbroker-endpoint-updater/master/admin/tunnelbroker-endpoint-updater.png",
