@@ -1275,6 +1275,16 @@
     "icon": "https://raw.githubusercontent.com/klein0r/ioBroker.gira-iot/master/admin/gira-iot.png",
     "type": "iot-systems"
   },
+  "glx-chat": {
+    "meta": "https://raw.githubusercontent.com/Dreamdancer100/ioBroker.glx-chat/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Dreamdancer100/ioBroker.glx-chat/main/admin/glx-chat.png",
+    "type": "messaging"
+  },
+  "glx-chat-menue": {
+    "meta": "https://raw.githubusercontent.com/Dreamdancer100/ioBroker.glx-chat-menue/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Dreamdancer100/ioBroker.glx-chat-menue/main/admin/glx-chat-menue.png",
+    "type": "messaging"
+  },
   "go-e": {
     "meta": "https://raw.githubusercontent.com/MK-2001/ioBroker.go-e/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/MK-2001/ioBroker.go-e/main/admin/go-echarger.png",
