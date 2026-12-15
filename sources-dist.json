@@ -1450,6 +1450,11 @@
     "icon": "https://raw.githubusercontent.com/rg-engineering/ioBroker.heatingcontrol/master/admin/heatingcontrol.png",
     "type": "climate-control"
   },
+  "heiko": {
+    "meta": "https://raw.githubusercontent.com/Zorax24/ioBroker.heiko/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Zorax24/ioBroker.heiko/main/admin/heiko.png",
+    "type": "climate-control"
+  },
   "heishamon": {
     "meta": "https://raw.githubusercontent.com/TobiasHanss/ioBroker.heishamon/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/TobiasHanss/ioBroker.heishamon/main/admin/heishamon.png",
