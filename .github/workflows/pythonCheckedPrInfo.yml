@@ -16,7 +16,9 @@ jobs:
   pythonCheckedPrInfo:
     name: python checked PR info
     if: |
-      github.repository == 'ioBroker/ioBroker.repositories'
+      github.repository == 'ioBroker/ioBroker.repositories' &&
+      github.event.action == 'labeled' &&
+      (github.event.label.name == 'python-check missing' || github.event.label.name == 'python-checked ✔')
 
     runs-on: ubuntu-latest
 
