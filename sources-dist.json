@@ -2720,6 +2720,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.opi/master/admin/opi.png",
     "type": "hardware"
   },
+  "opnsense": {
+    "meta": "https://raw.githubusercontent.com/AlanSRU/ioBroker.opnsense/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/AlanSRU/ioBroker.opnsense/main/admin/opnsense.png",
+    "type": "network"
+  },
   "oppoplayer": {
     "meta": "https://raw.githubusercontent.com/volkerrichert/ioBroker.oppoplayer/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/volkerrichert/ioBroker.oppoplayer/master/admin/oppoplayer.png",
