@@ -1779,6 +1779,12 @@
     "type": "hardware",
     "version": "5.0.0"
   },
+  "laundrylens": {
+    "meta": "https://raw.githubusercontent.com/backfisch88/ioBroker.laundrylens/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/backfisch88/ioBroker.laundrylens/main/admin/icon.png",
+    "type": "general",
+    "version": "0.7.3"
+  },
   "lcn": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.lcn/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.lcn/master/admin/lcn.png",
