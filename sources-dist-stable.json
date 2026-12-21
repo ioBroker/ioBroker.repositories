@@ -2367,6 +2367,12 @@
     "type": "vehicle",
     "version": "0.0.3"
   },
+  "nmea": {
+    "meta": "https://raw.githubusercontent.com/ioSofting/ioBroker.nmea/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioSofting/ioBroker.nmea/main/admin/nmea.png",
+    "type": "protocols",
+    "version": "3.1.1"
+  },
   "node-red": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.node-red/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.node-red/master/admin/node-red.png",
