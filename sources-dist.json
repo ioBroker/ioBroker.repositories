@@ -1450,6 +1450,11 @@
     "icon": "https://raw.githubusercontent.com/rg-engineering/ioBroker.heatingcontrol/master/admin/heatingcontrol.png",
     "type": "climate-control"
   },
+  "heiko": {
+    "meta": "https://raw.githubusercontent.com/Zorax24/ioBroker.heiko/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Zorax24/ioBroker.heiko/main/admin/heiko.png",
+    "type": "climate-control"
+  },
   "heishamon": {
     "meta": "https://raw.githubusercontent.com/TobiasHanss/ioBroker.heishamon/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/TobiasHanss/ioBroker.heishamon/main/admin/heishamon.png",
@@ -2310,6 +2315,11 @@
     "icon": "https://raw.githubusercontent.com/SimonFischer04/ioBroker.miner/main/admin/miner.png",
     "type": "hardware"
   },
+  "minmax": {
+    "meta": "https://raw.githubusercontent.com/rg-engineering/ioBroker.minmax/master/io-package.json",
+    "icon": "https://raw.githubusercontent.com/rg-engineering/ioBroker.minmax/master/admin/minmax.png",
+    "type": "logic"
+  },
   "minuaru": {
     "meta": "https://raw.githubusercontent.com/minukodu/ioBroker.minuaru/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/minukodu/ioBroker.minuaru/main/admin/minuaru.png",
@@ -2511,8 +2521,8 @@
     "type": "vehicle"
   },
   "nmea": {
-    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.nmea/main/io-package.json",
-    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.nmea/main/admin/nmea.png",
+    "meta": "https://raw.githubusercontent.com/ioSofting/ioBroker.nmea/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioSofting/ioBroker.nmea/main/admin/nmea.png",
     "type": "protocols"
   },
   "node-red": {
@@ -3028,6 +3038,11 @@
   "pylontech": {
     "meta": "https://raw.githubusercontent.com/PLCHome/ioBroker.pylontech/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/PLCHome/ioBroker.pylontech/master/admin/pylontech.png",
+    "type": "energy"
+  },
+  "qhome-ess-hyb-g2": {
+    "meta": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.qhome-ess-hyb-g2/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.qhome-ess-hyb-g2/main/admin/qhome-ess-hyb-g2.png",
     "type": "energy"
   },
   "radar2": {
