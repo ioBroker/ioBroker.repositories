@@ -4325,6 +4325,11 @@
     "icon": "https://raw.githubusercontent.com/TA2k/ioBroker.vw-connect/master/admin/vw-connect.png",
     "type": "vehicle"
   },
+  "wabenwatt": {
+    "meta": "https://raw.githubusercontent.com/TeamCato/ioBroker.wabenwatt/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/TeamCato/ioBroker.wabenwatt/main/admin/wabenwatt.png",
+    "type": "energy"
+  },
   "waip-web": {
     "meta": "https://raw.githubusercontent.com/rnc11/ioBroker.waip-web/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/rnc11/ioBroker.waip-web/main/admin/waip-web.png",
