@@ -250,6 +250,11 @@
     "icon": "https://raw.githubusercontent.com/barloew/ioBroker.aquaclean-bridge/main/admin/aquaclean-bridge.png",
     "type": "household"
   },
+  "aquamedic-smartdrift": {
+    "meta": "https://raw.githubusercontent.com/ThorstenBoettler/ioBroker.aquamedic-smartdrift/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ThorstenBoettler/ioBroker.aquamedic-smartdrift/main/admin/aquamedic-smartdrift.png",
+    "type": "household"
+  },
   "artnet": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.artnet/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.artnet/master/admin/artnet.png",
