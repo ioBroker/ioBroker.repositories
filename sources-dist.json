@@ -4664,5 +4664,10 @@
     "meta": "https://raw.githubusercontent.com/Flixhummel/ioBroker.zwift/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Flixhummel/ioBroker.zwift/main/admin/zwift.png",
     "type": "health"
+  },
+  "fritzbox-usb": {
+    "meta": "https://raw.githubusercontent.com/Thorhammer1967/iobroker.fritzbox-usb/master/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Thorhammer1967/iobroker.fritzbox-usb/master/admin/fritzbox-usb.svg",
+    "type": "hardware"
   }
 }
