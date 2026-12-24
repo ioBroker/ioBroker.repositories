@@ -1,0 +1,41 @@
+# This workflow handles the 'ai-precheck ?' and 'ai-prechecked ✔' labels on pull requests.
+
+name: AI Precheck PR Info
+
+#
+# WARNING:
+#    ** Do NOT run untrusted code when using pull_request_target **
+# pull_request_target is needed as pull_request does not provide secrets and so no
+# labeling of PR is possible.
+#
+on:
+  pull_request_target:
+    types: [labeled, unlabeled]
+  # Dispatched by src/check.mts, which adds 'ai-precheck ?' with the default GITHUB_TOKEN — an event
+  # from that token does not start the 'labeled' run, so the PR number is passed explicitly here.
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: 'PR number to process'
+        required: true
+
+jobs:
+  aiPrecheckPrInfo:
+    name: AI precheck PR info
+    if: |
+      github.repository == 'ioBroker/ioBroker.repositories'
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        # safe operation as no ref is specified and so base branch is checked out
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm i
+      - run: npm run aiPrecheckPrInfo
+        env:
+          OWN_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.inputs.pr }}
