@@ -1850,6 +1850,11 @@
     "icon": "https://raw.githubusercontent.com/arteck/ioBroker.judoisoft/master/admin/judo.png",
     "type": "household"
   },
+  "jura-wifi-2": {
+    "meta": "https://raw.githubusercontent.com/agross/ioBroker.jura-wifi-2/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/agross/ioBroker.jura-wifi-2/main/admin/jura-wifi-2.svg",
+    "type": "iot-systems"
+  },
   "kanban": {
     "meta": "https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/kanban.png",
