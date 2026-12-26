@@ -130,6 +130,11 @@
     "icon": "https://raw.githubusercontent.com/misanorot/ioBroker.alarm/master/admin/alarm.png",
     "type": "alarm"
   },
+  "alarmclock": {
+    "meta": "https://raw.githubusercontent.com/vganswind/ioBroker.alarmclock/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/vganswind/ioBroker.alarmclock/main/admin/alarmclock.png",
+    "type": "alarm"
+  },
   "alexa-shoppinglist": {
     "meta": "https://raw.githubusercontent.com/MiRo1310/ioBroker.alexa-shoppinglist/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/MiRo1310/ioBroker.alexa-shoppinglist/main/admin/alexa-shoppinglist.png",
