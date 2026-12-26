@@ -1310,6 +1310,11 @@
     "icon": "https://raw.githubusercontent.com/bueste/ioBroker.goodwe-sems/main/admin/goodwe-sems.png",
     "type": "energy"
   },
+  "google-drive": {
+    "meta": "https://raw.githubusercontent.com/ThomasPohl/ioBroker.google-drive/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ThomasPohl/ioBroker.google-drive/main/admin/google-drive.png",
+    "type": "storage"
+  },
   "google-sharedlocations2": {
     "meta": "https://raw.githubusercontent.com/Garfonso/ioBroker.google-sharedlocations2/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Garfonso/ioBroker.google-sharedlocations2/main/admin/google-sharedlocations2.png",
