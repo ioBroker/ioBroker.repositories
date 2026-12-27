@@ -980,6 +980,11 @@
     "icon": "https://raw.githubusercontent.com/energy-tracker/ioBroker.energy-tracker/main/admin/energy-tracker.png",
     "type": "iot-systems"
   },
+  "energy-watchdog": {
+    "meta": "https://raw.githubusercontent.com/stmiko/ioBroker.energy-watchdog/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/stmiko/ioBroker.energy-watchdog/main/admin/energy-watchdog.png",
+    "type": "energy"
+  },
   "energymanager": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.energymanager/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.energymanager/master/admin/energymanager.png",
