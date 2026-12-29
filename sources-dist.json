@@ -245,6 +245,11 @@
     "icon": "https://raw.githubusercontent.com/zhihaining/ioBroker.apsystems-ez1/master/admin/apsystems-ez1.png",
     "type": "energy"
   },
+  "aqara-cloud": {
+    "meta": "https://raw.githubusercontent.com/ticaki/ioBroker.aqara-cloud/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ticaki/ioBroker.aqara-cloud/main/admin/aqara-cloud.png",
+    "type": "iot-systems"
+  },
   "aquaclean-bridge": {
     "meta": "https://raw.githubusercontent.com/barloew/ioBroker.aquaclean-bridge/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/barloew/ioBroker.aquaclean-bridge/main/admin/aquaclean-bridge.png",
