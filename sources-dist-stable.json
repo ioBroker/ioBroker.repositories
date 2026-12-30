@@ -3225,6 +3225,12 @@
     "type": "network",
     "version": "1.0.2"
   },
+  "sip-phone": {
+    "meta": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.sip-phone/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.sip-phone/main/admin/sip-phone.png",
+    "type": "communication",
+    "version": "0.1.5"
+  },
   "skiinfo": {
     "meta": "https://raw.githubusercontent.com/oweitman/ioBroker.skiinfo/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/oweitman/ioBroker.skiinfo/main/admin/skiinfo.png",
