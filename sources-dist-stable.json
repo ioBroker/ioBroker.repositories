@@ -201,6 +201,12 @@
     "type": "garden",
     "version": "0.2.1"
   },
+  "anycubic-cloud": {
+    "meta": "https://raw.githubusercontent.com/hwiedermann/ioBroker.anycubic-cloud/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/hwiedermann/ioBroker.anycubic-cloud/main/admin/anycubic-cloud.svg",
+    "type": "hardware",
+    "version": "0.4.2"
+  },
   "apcups": {
     "meta": "https://raw.githubusercontent.com/XHunter74/ioBroker.apcups/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/XHunter74/ioBroker.apcups/master/admin/ups.png",
