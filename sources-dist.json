@@ -1220,6 +1220,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.fritzbox/master/admin/fritzbox.png",
     "type": "infrastructure"
   },
+  "fritzbox-usb": {
+    "meta": "https://raw.githubusercontent.com/Thorhammer1967/iobroker.fritzbox-usb/master/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Thorhammer1967/iobroker.fritzbox-usb/master/admin/fritzbox-usb.svg",
+    "type": "hardware"
+  },
   "fritzdect": {
     "meta": "https://raw.githubusercontent.com/foxthefox/ioBroker.fritzdect/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/foxthefox/ioBroker.fritzdect/master/admin/fritzdect_logo.png",
