@@ -455,6 +455,11 @@
     "icon": "https://raw.githubusercontent.com/Percy2Live/ioBroker.bluetti/main/admin/bluetti.png",
     "type": "energy"
   },
+  "bluetti-ble": {
+    "meta": "https://raw.githubusercontent.com/Garfonso/ioBroker.bluetti-ble/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Garfonso/ioBroker.bluetti-ble/main/admin/bluetti-ble.png",
+    "type": "energy"
+  },
   "blustream-acm": {
     "meta": "https://raw.githubusercontent.com/AlanSRU/ioBroker.blustream-acm/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/AlanSRU/ioBroker.blustream-acm/main/admin/blustream-acm.png",
@@ -1029,6 +1034,11 @@
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.epson_stylus_px830/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.epson_stylus_px830/master/admin/epson_stylus_px830.png",
     "type": "infrastructure"
+  },
+  "eseecloud-local": {
+    "meta": "https://raw.githubusercontent.com/FreeProgrammer1/ioBroker.eseecloud-local/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/FreeProgrammer1/ioBroker.eseecloud-local/main/admin/eseecloud-local.svg",
+    "type": "multimedia"
   },
   "esmobil": {
     "meta": "https://raw.githubusercontent.com/beabel/ioBroker.esmobil/main/io-package.json",
