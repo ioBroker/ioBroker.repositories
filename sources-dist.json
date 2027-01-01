@@ -260,6 +260,11 @@
     "icon": "https://raw.githubusercontent.com/Bannsaenger/ioBroker.artnet-recorder/master/admin/artnet-recorder.png",
     "type": "lighting"
   },
+  "arylic": {
+    "meta": "https://raw.githubusercontent.com/schnti/ioBroker.arylic/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/schnti/ioBroker.arylic/main/admin/arylic.png",
+    "type": "multimedia"
+  },
   "assistant": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.assistant/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.assistant/main/admin/assistant.svg",
@@ -440,9 +445,19 @@
     "icon": "https://raw.githubusercontent.com/Uwe1958/ioBroker.bluesound/main/admin/bluesound.png",
     "type": "multimedia"
   },
+  "bluetooth-player": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.bluetooth-player/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.bluetooth-player/main/admin/bluetooth-player.svg",
+    "type": "multimedia"
+  },
   "bluetti": {
     "meta": "https://raw.githubusercontent.com/Percy2Live/ioBroker.bluetti/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Percy2Live/ioBroker.bluetti/main/admin/bluetti.png",
+    "type": "energy"
+  },
+  "bluetti-ble": {
+    "meta": "https://raw.githubusercontent.com/Garfonso/ioBroker.bluetti-ble/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Garfonso/ioBroker.bluetti-ble/main/admin/bluetti-ble.png",
     "type": "energy"
   },
   "blustream-acm": {
@@ -1020,6 +1035,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.epson_stylus_px830/master/admin/epson_stylus_px830.png",
     "type": "infrastructure"
   },
+  "eseecloud-local": {
+    "meta": "https://raw.githubusercontent.com/FreeProgrammer1/ioBroker.eseecloud-local/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/FreeProgrammer1/ioBroker.eseecloud-local/main/admin/eseecloud-local.svg",
+    "type": "multimedia"
+  },
   "esmobil": {
     "meta": "https://raw.githubusercontent.com/beabel/ioBroker.esmobil/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/beabel/ioBroker.esmobil/main/admin/esmobil.png",
@@ -1438,6 +1458,11 @@
   "heatingcontrol": {
     "meta": "https://raw.githubusercontent.com/rg-engineering/ioBroker.heatingcontrol/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/rg-engineering/ioBroker.heatingcontrol/master/admin/heatingcontrol.png",
+    "type": "climate-control"
+  },
+  "heiko": {
+    "meta": "https://raw.githubusercontent.com/Zorax24/ioBroker.heiko/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Zorax24/ioBroker.heiko/main/admin/heiko.png",
     "type": "climate-control"
   },
   "heishamon": {
@@ -2055,6 +2080,11 @@
     "icon": "https://raw.githubusercontent.com/VierlingMt/ioBroker.mach/main/admin/mach.png",
     "type": "vehicle"
   },
+  "maro": {
+    "meta": "https://raw.githubusercontent.com/brewtalist/ioBroker.maro/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/brewtalist/ioBroker.maro/main/admin/maro.png",
+    "type": "household"
+  },
   "material": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.material/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.material/master/admin/material.png",
@@ -2290,6 +2320,11 @@
     "icon": "https://raw.githubusercontent.com/SimonFischer04/ioBroker.miner/main/admin/miner.png",
     "type": "hardware"
   },
+  "minmax": {
+    "meta": "https://raw.githubusercontent.com/rg-engineering/ioBroker.minmax/master/io-package.json",
+    "icon": "https://raw.githubusercontent.com/rg-engineering/ioBroker.minmax/master/admin/minmax.png",
+    "type": "logic"
+  },
   "minuaru": {
     "meta": "https://raw.githubusercontent.com/minukodu/ioBroker.minuaru/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/minukodu/ioBroker.minuaru/main/admin/minuaru.png",
@@ -2491,8 +2526,8 @@
     "type": "vehicle"
   },
   "nmea": {
-    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.nmea/main/io-package.json",
-    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.nmea/main/admin/nmea.png",
+    "meta": "https://raw.githubusercontent.com/ioSofting/ioBroker.nmea/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioSofting/ioBroker.nmea/main/admin/nmea.png",
     "type": "protocols"
   },
   "node-red": {
@@ -2685,6 +2720,11 @@
     "icon": "https://raw.githubusercontent.com/DrozmotiX/ioBroker.opentherm/main/admin/opentherm.png",
     "type": "hardware"
   },
+  "openwa": {
+    "meta": "https://raw.githubusercontent.com/ThorstenBoettler/ioBroker.openwa/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ThorstenBoettler/ioBroker.openwa/main/admin/openwa.png",
+    "type": "messaging"
+  },
   "openwb2": {
     "meta": "https://raw.githubusercontent.com/seaspotter/ioBroker.openwb2/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/seaspotter/ioBroker.openwb2/main/admin/openwb2.png",
@@ -2704,6 +2744,11 @@
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.opi/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.opi/master/admin/opi.png",
     "type": "hardware"
+  },
+  "opnsense": {
+    "meta": "https://raw.githubusercontent.com/AlanSRU/ioBroker.opnsense/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/AlanSRU/ioBroker.opnsense/main/admin/opnsense.png",
+    "type": "network"
   },
   "oppoplayer": {
     "meta": "https://raw.githubusercontent.com/volkerrichert/ioBroker.oppoplayer/master/io-package.json",
@@ -2780,6 +2825,11 @@
     "icon": "https://raw.githubusercontent.com/simatec/ioBroker.pegelalarm/master/admin/pegelalarm.png",
     "type": "weather"
   },
+  "pfsense": {
+    "meta": "https://raw.githubusercontent.com/AlanSRU/ioBroker.pfsense/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/AlanSRU/ioBroker.pfsense/main/admin/pfsense.png",
+    "type": "network"
+  },
   "ph803w": {
     "meta": "https://raw.githubusercontent.com/Apollon77/ioBroker.ph803w/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/Apollon77/ioBroker.ph803w/main/admin/ph803w_icon.png",
@@ -2799,6 +2849,11 @@
     "meta": "https://raw.githubusercontent.com/reloxx13/ioBroker.philips-air-cloud/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/reloxx13/ioBroker.philips-air-cloud/master/admin/philips-air.png",
     "type": "household"
+  },
+  "philips-hue": {
+    "meta": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.philips-hue/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.philips-hue/main/admin/philips-hue.svg",
+    "type": "lighting"
   },
   "philips-tv": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.philips-tv/master/io-package.json",
@@ -2995,6 +3050,11 @@
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.python/main/admin/python.svg",
     "type": "logic"
   },
+  "qhome-ess-hyb-g2": {
+    "meta": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.qhome-ess-hyb-g2/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.qhome-ess-hyb-g2/main/admin/qhome-ess-hyb-g2.png",
+    "type": "energy"
+  },
   "radar2": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.radar2/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.radar2/master/admin/radar2.png",
@@ -3014,6 +3074,11 @@
     "meta": "https://raw.githubusercontent.com/aruttkamp/ioBroker.rct/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/aruttkamp/ioBroker.rct/main/admin/rct-logo.square.png",
     "type": "energy"
+  },
+  "recorder": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.recorder/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.recorder/main/admin/recorder.svg",
+    "type": "storage"
   },
   "refoss": {
     "meta": "https://raw.githubusercontent.com/Refoss/ioBroker.refoss/main/io-package.json",
@@ -3335,6 +3400,11 @@
     "icon": "https://raw.githubusercontent.com/lubepi/ioBroker.simple-proxy-manager/main/admin/simple-proxy-manager.png",
     "type": "network"
   },
+  "sip-phone": {
+    "meta": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.sip-phone/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/sadam6752-tech/ioBroker.sip-phone/main/admin/sip-phone.png",
+    "type": "communication"
+  },
   "skiinfo": {
     "meta": "https://raw.githubusercontent.com/oweitman/ioBroker.skiinfo/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/oweitman/ioBroker.skiinfo/main/admin/skiinfo.png",
@@ -3620,6 +3690,11 @@
     "icon": "https://raw.githubusercontent.com/SmarthomeElektroniker/ioBroker.sungrow-local/main/admin/sungrow-local.png",
     "type": "energy"
   },
+  "sungrow-wifi-v31-local": {
+    "meta": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.sungrow-wifi-v31-local/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Exc3pt10n/ioBroker.sungrow-wifi-v31-local/main/admin/sungrow-wifi-v31-local.png",
+    "type": "energy"
+  },
   "sunseeker": {
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.sunseeker/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.sunseeker/main/admin/sunseeker.png",
@@ -3824,6 +3899,11 @@
     "meta": "https://raw.githubusercontent.com/tronity/ioBroker.tronity/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/tronity/ioBroker.tronity/main/admin/tronity.png",
     "type": "vehicle"
+  },
+  "ts-presence": {
+    "meta": "https://raw.githubusercontent.com/Flyor/ioBroker.ts-presence/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Flyor/ioBroker.ts-presence/main/admin/ts-presence.png",
+    "type": "messaging"
   },
   "tunnelbroker-endpoint-updater": {
     "meta": "https://raw.githubusercontent.com/wattnpapa/ioBroker.tunnelbroker-endpoint-updater/master/io-package.json",
@@ -4285,6 +4365,11 @@
     "icon": "https://raw.githubusercontent.com/pottio/ioBroker.warp/main/admin/warp.png",
     "type": "vehicle"
   },
+  "wastemanager": {
+    "meta": "https://raw.githubusercontent.com/Xbrrudi/ioBroker.wastemanager/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/Xbrrudi/ioBroker.wastemanager/main/admin/wastemanager.svg",
+    "type": "date-and-time"
+  },
   "waterkotte-easycon": {
     "meta": "https://raw.githubusercontent.com/theknut/ioBroker.waterkotte-easycon/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/theknut/ioBroker.waterkotte-easycon/main/admin/waterkotte-easycon.png",
@@ -4294,6 +4379,11 @@
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.wattcycle/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.wattcycle/main/admin/wattcycle.png",
     "type": "energy"
+  },
+  "weather-insights": {
+    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.weather-insights/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.weather-insights/main/admin/weather-insights.png",
+    "type": "weather"
   },
   "weather-warnings": {
     "meta": "https://raw.githubusercontent.com/ticaki/ioBroker.weather-warnings/main/io-package.json",
@@ -4384,6 +4474,11 @@
     "meta": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.wifilight/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.wifilight/master/admin/wifilight.png",
     "type": "lighting"
+  },
+  "wifiwhirl": {
+    "meta": "https://raw.githubusercontent.com/WifiWhirl/ioBroker.wifiwhirl/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/WifiWhirl/ioBroker.wifiwhirl/main/admin/wifiwhirl.png",
+    "type": "household"
   },
   "wiim": {
     "meta": "https://raw.githubusercontent.com/KaiIOB/ioBroker.wiim/main/io-package.json",

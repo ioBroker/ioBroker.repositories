@@ -174,7 +174,10 @@ You must, of course, take in count the licenses of components that are used in y
 ### Testing
 The Adapter Creator will create all necessary files and deps for the testing,
 see also https://github.com/ioBroker/ioBroker.example/tree/master/JavaScript/test .
-Tests are then run by GitHub Action (also pre-generated)
+The pre-generated GitHub Actions workflow runs the package tests (`npm run test:package`), the integration test
+(`npm run test:integration`) and your own unit tests only if their script is called `test:unit`. It never runs `npm test`.
+Adapters created with create-adapter 4.2.1 or older call this script `test:js` or `test:ts`, so their own tests do not run
+in CI: rename it to `test:unit`, see the [migration guide](https://github.com/ioBroker/create-adapter/blob/master/docs/updates/20261217_unit_tests_in_ci.md).
     
 ### Types
 The `io-package.json` must have an attribute type in common part.

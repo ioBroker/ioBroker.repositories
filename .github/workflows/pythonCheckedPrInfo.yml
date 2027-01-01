@@ -1,0 +1,35 @@
+# This workflow handles the 'python-check missing' and 'python-checked ✔' labels on pull requests.
+
+name: Python Checked PR Info
+
+#
+# WARNING:
+#    ** Do NOT run untrusted code when using pull_request_target **
+# pull_request_target is needed as pull_request does not provide secrets and so no
+# labeling of PR is possible.
+#
+on:
+  pull_request_target:
+    types: [labeled, unlabeled]
+
+jobs:
+  pythonCheckedPrInfo:
+    name: python checked PR info
+    if: |
+      github.repository == 'ioBroker/ioBroker.repositories' &&
+      github.event.action == 'labeled' &&
+      (github.event.label.name == 'python-check missing' || github.event.label.name == 'python-checked ✔')
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        # safe operation as no ref is specified and so base branch is checked out
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm i
+      - run: npm run pythonCheckedPrInfo
+        env:
+          OWN_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
