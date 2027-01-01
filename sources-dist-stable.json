@@ -2241,12 +2241,6 @@
     "type": "climate-control",
     "version": "2.0.0"
   },
-  "mobile": {
-    "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.mobile/master/io-package.json",
-    "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.mobile/master/admin/mobile.png",
-    "type": "visualization",
-    "version": "1.0.1"
-  },
   "modbus": {
     "meta": "https://raw.githubusercontent.com/ioBroker/ioBroker.modbus/master/io-package.json",
     "icon": "https://raw.githubusercontent.com/ioBroker/ioBroker.modbus/master/admin/modbus.png",
