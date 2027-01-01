@@ -3720,6 +3720,11 @@
     "icon": "https://raw.githubusercontent.com/weberk/ioBroker.ta-blnet/main/admin/ta-blnet.png",
     "type": "climate-control"
   },
+  "tablet-manager": {
+    "meta": "https://raw.githubusercontent.com/helfi9999/ioBroker.tablet-manager/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/helfi9999/ioBroker.tablet-manager/main/admin/tablet-manager.png",
+    "type": "hardware"
+  },
   "tado": {
     "meta": "https://raw.githubusercontent.com/DrozmotiX/ioBroker.tado/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/DrozmotiX/ioBroker.tado/main/admin/tado.png",
