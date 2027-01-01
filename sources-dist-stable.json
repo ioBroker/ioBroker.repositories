@@ -3189,6 +3189,12 @@
     "type": "iot-systems",
     "version": "12.1.2"
   },
+  "shoppingroute": {
+    "meta": "https://raw.githubusercontent.com/RaviniZib/ioBroker.shoppingroute/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/RaviniZib/ioBroker.shoppingroute/main/admin/shoppingroute.png",
+    "type": "logic",
+    "version": "0.6.6"
+  },
   "shrdzm": {
     "meta": "https://raw.githubusercontent.com/mcm4iob/ioBroker.shrdzm/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/mcm4iob/ioBroker.shrdzm/main/admin/shrdzm.png",
