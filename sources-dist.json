@@ -1295,6 +1295,11 @@
     "icon": "https://raw.githubusercontent.com/klein0r/ioBroker.gira-iot/master/admin/gira-iot.png",
     "type": "iot-systems"
   },
+  "github-status": {
+    "meta": "https://raw.githubusercontent.com/AlPi-BRV/ioBroker.github-status/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/AlPi-BRV/ioBroker.github-status/main/admin/github-status.png",
+    "type": "misc-data"
+  },
   "go-e": {
     "meta": "https://raw.githubusercontent.com/MK-2001/ioBroker.go-e/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/MK-2001/ioBroker.go-e/main/admin/go-echarger.png",
