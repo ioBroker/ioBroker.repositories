@@ -3650,6 +3650,11 @@
     "icon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.stiebel-isg/master/admin/stiebel-isg.png",
     "type": "climate-control"
   },
+  "sun-shading": {
+    "meta": "https://raw.githubusercontent.com/ticaki/ioBroker.sun-shading/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/ticaki/ioBroker.sun-shading/main/admin/sun-shading.png",
+    "type": "climate-control"
+  },
   "sun2000": {
     "meta": "https://raw.githubusercontent.com/bolliy/ioBroker.sun2000/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/bolliy/ioBroker.sun2000/main/admin/sun2000.png",
