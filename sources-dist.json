@@ -1095,6 +1095,11 @@
     "icon": "https://raw.githubusercontent.com/Bannsaenger/ioBroker.extron/master/admin/extron.png",
     "type": "hardware"
   },
+  "ezdis": {
+    "meta": "https://raw.githubusercontent.com/EzDIS-App/ioBroker.ezdis/main/io-package.json",
+    "icon": "https://raw.githubusercontent.com/EzDIS-App/ioBroker.ezdis/main/admin/ezdis.png",
+    "type": "energy"
+  },
   "f1": {
     "meta": "https://raw.githubusercontent.com/bloop16/ioBroker.f1/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/bloop16/ioBroker.f1/main/admin/f1.png",
